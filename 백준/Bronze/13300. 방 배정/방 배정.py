@@ -26,8 +26,7 @@ for grade in dict_student.values():
         if cnt == 0:
             continue
         elif cnt > K:
-            req_room = cnt // K + 1
-            answer += req_room
+            answer += (cnt + K - 1) // K
         else:
             answer += 1
 
